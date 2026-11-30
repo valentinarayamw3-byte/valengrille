@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valen Grille</title>
+<meta name="theme-color" content="#0a0807">
+<meta name="description" content="Press kit de Valen Grille: productor, multiinstrumentista y DJ. Set híbrido de electrónica con guitarra en vivo. Booking, bio, fotos de prensa y fechas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@700;800&family=Oswald:wght@400;500&family=Barlow:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout: press kit de una columna, numerado 01–07 como dossier; foto a sangre en la portada, satén y pintura como textura; negro + rojo fuego */
+  --ink:#0a0807;
+  --soot:#15100e;
+  --line:rgba(239,229,214,.14);
+  --bone:#efe5d6;
+  --ash:#a89a8e;
+  --fire:#e3321c;
+  --ember:#ff7a3c;
+  --serif:"Barlow",system-ui,sans-serif;--display:"Unbounded","Arial Black",sans-serif;--cond:"Oswald","Arial Narrow",sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease-out:cubic-bezier(0.23,1,0.32,1);
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--ink);scroll-padding-top:80px;scrollbar-color:#3a2a25 var(--ink);scrollbar-width:thin}
+body{background:var(--ink);color:var(--bone);font:16px/1.65 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+img,video{max-width:100%;display:block}
+:focus-visible{outline:2px solid var(--ember);outline-offset:4px;border-radius:4px}
+::selection{background:var(--fire);color:var(--ink)}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:12px;z-index:100;background:var(--fire);color:var(--ink);padding:10px 16px;border-radius:999px;text-decoration:none;font-weight:600}
+.skip:focus{left:16px}
+.muted{color:var(--ash)}
+.small{font-size:14px}
+
+/* grano + viñeta */
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:90;opacity:.08;animation:grain 5s steps(10) infinite;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-4%,3%)}50%{transform:translate(3%,-5%)}75%{transform:translate(-6%,2%)}100%{transform:translate(0,0)}}
+.leak{position:fixed;inset:0;pointer-events:none;z-index:89;background:radial-gradient(120% 90% at 50% 50%,transparent 58%,rgba(0,0,0,.5) 100%),radial-gradient(40% 35% at 100% 0%,rgba(255,96,40,.08),transparent 70%)}
+
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:80;background:linear-gradient(rgba(10,8,7,.85),rgba(10,8,7,0));transition:background-color .3s ease}
+header.solid{background:rgba(8,5,5,.94);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}
+.logo{font:italic 400 24px var(--serif);text-decoration:none}
+nav{display:flex;gap:22px;align-items:center}
+nav a{text-decoration:none;font-size:14px;color:var(--ash);transition:color 180ms ease}
+nav a:hover{color:var(--bone)}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:600 14px var(--body);padding:13px 22px;border-radius:999px;border:1px solid var(--bone);background:none;color:var(--bone);cursor:pointer;transition:background-color 180ms var(--ease-out),color 180ms var(--ease-out),border-color 180ms var(--ease-out),transform 160ms var(--ease-out)}
+.btn:active{transform:scale(.97)}
+.btn.f{background:var(--fire);border-color:var(--fire);color:var(--ink)}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:var(--bone);color:var(--ink)}.btn.f:hover{background:var(--ember);border-color:var(--ember)}}
+.bar .btn{padding:9px 16px}
+@media (max-width:760px){nav a:not(.btn){display:none}}
+
+/* HERO */
+.hero{position:relative;min-height:max(680px,100svh);display:grid;align-items:end;overflow:hidden;isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:62% 30%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,8,7,.92) 0%,rgba(10,8,7,.6) 42%,rgba(10,8,7,.05) 75%),linear-gradient(0deg,var(--ink) 0%,transparent 40%)}
+.hero .splat{position:absolute;z-index:-1;width:min(30vw,380px);aspect-ratio:1;left:28vw;top:12vh;background:url(tx/splat1.png) center/contain no-repeat;opacity:.75;transform:rotate(-14deg);mix-blend-mode:screen}
+.hero-in{padding:0 0 9vh;max-width:640px}
+.kit{font-size:14px;color:var(--ash);margin-bottom:18px}
+.hero h1{font:400 clamp(76px,13vw,190px)/.8 var(--serif);letter-spacing:-.045em}
+.hero h1 span{display:block;font-style:italic;padding-left:.5em}
+.hero .lede{font:400 clamp(20px,2.1vw,27px)/1.3 var(--serif);margin:26px 0 20px;max-width:30ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tag{border:1px solid var(--line);background:rgba(10,8,7,.45);backdrop-filter:blur(6px);border-radius:999px;padding:6px 13px;font-size:13px;color:var(--bone)}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+@media (max-width:760px){.hero .bg img{object-position:68% 20%}.hero::after{background:linear-gradient(0deg,var(--ink) 8%,rgba(10,8,7,.7) 45%,rgba(10,8,7,.1) 80%)}.hero .splat{left:auto;right:-10vw;top:14vh;width:60vw}}
+
+/* franja de venues */
+.strip{border-block:1px solid var(--line);overflow:hidden;background:var(--soot)}
+.mq{display:flex;gap:34px;width:max-content;padding:16px 0;white-space:nowrap;font:italic 400 clamp(22px,2.6vw,32px) var(--serif);animation:mq 90s linear infinite}
+.mq .st{width:.45em;height:.45em;color:var(--fire);align-self:center}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* cifras */
+.figs{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}
+.fig{padding:34px 24px 30px 0;border-right:1px solid var(--line)}
+.fig:last-child{border-right:0}
+.fig b{display:block;font:400 clamp(48px,6vw,84px)/.95 var(--serif);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.fig span{display:block;color:var(--ash);font-size:14px;margin-top:10px;max-width:24ch}
+@media (max-width:760px){.figs{grid-template-columns:1fr 1fr}.fig:nth-child(2){border-right:0}.fig:nth-child(-n+2){border-bottom:1px solid var(--line)}.fig{padding-left:0}}
+
+/* secciones */
+.sec{padding:15vh 0 4vh;position:relative}
+.sh{display:grid;grid-template-columns:110px 1fr;gap:20px;align-items:baseline;margin-bottom:6vh}
+.sh .n{font:400 15px var(--serif);color:var(--fire);font-variant-numeric:tabular-nums}
+.sh h2{font:400 clamp(48px,7vw,96px)/.9 var(--serif);letter-spacing:-.04em;position:relative;width:fit-content;z-index:0;text-wrap:balance}
+.sh h2::after{content:"";position:absolute;left:-3%;bottom:-.06em;width:106%;height:.32em;background:url(tx/brush.png) left center/100% 100% no-repeat;z-index:-1;opacity:.8;transform:rotate(-1.2deg)}
+.body{margin-left:130px}
+@media (max-width:760px){.sh{grid-template-columns:1fr;gap:6px}.body{margin-left:0}}
+
+/* bio */
+.bio{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:start}
+.bio .short{font:400 clamp(21px,2vw,26px)/1.45 var(--serif)}
+.bio .tools{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}
+details{border-top:1px solid var(--line);padding-top:18px}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;align-items:center;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary .pl{width:22px;height:22px;border-radius:50%;border:1px solid var(--bone);display:grid;place-items:center;transition:transform 200ms var(--ease-out)}
+details[open] summary .pl{transform:rotate(45deg)}
+details .full{color:var(--ash);margin-top:16px;display:grid;gap:14px;max-width:62ch}
+.bio figure{position:relative;border-radius:999px 999px 6px 6px;overflow:hidden;aspect-ratio:3/4}
+.bio figure img{width:100%;height:100%;object-fit:cover}
+.bio figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.75));font-size:13px}
+@media (max-width:860px){.bio{grid-template-columns:1fr}.bio figure{max-width:420px}}
+
+/* tablas/listas */
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:110px 1.3fr 1fr 1fr;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row .y{color:var(--fire);font-variant-numeric:tabular-nums;font-size:15px}
+.row .t{font:400 clamp(20px,2vw,26px)/1.15 var(--serif)}
+.row .p,.row .r{color:var(--ash);font-size:14px}
+.row .r{text-align:right}
+.row.hl .t::after{content:"Debut";margin-left:10px;vertical-align:middle;font:600 11px var(--body);background:var(--fire);color:var(--ink);border-radius:999px;padding:4px 9px}
+@media (max-width:760px){.row{grid-template-columns:1fr;gap:2px}.row .r{text-align:left}}
+
+/* set */
+.set{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.set video{width:100%;aspect-ratio:9/14;object-fit:cover;border-radius:6px}
+.set .vbox{position:relative}
+.vctl{position:absolute;right:14px;top:14px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(239,229,214,.92);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.vctl svg{width:14px;height:14px}.vctl .pl2{display:none}.vctl.paused .pa{display:none}.vctl.paused .pl2{display:inline}
+.set dl{display:grid;gap:0;border-top:1px solid var(--line)}
+.set dl div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.set dt{color:var(--ash);font-size:14px}
+.set dd{font:400 19px/1.3 var(--serif)}
+.set .intro{font:400 clamp(20px,2vw,25px)/1.4 var(--serif);margin-bottom:26px}
+@media (max-width:860px){.set{grid-template-columns:1fr}.set .vbox{max-width:420px}.set dl div{grid-template-columns:1fr;gap:2px}}
+
+/* marcas */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.card{border:1px solid var(--line);border-radius:16px;padding:24px;background:var(--soot);display:flex;flex-direction:column;gap:10px;min-height:220px}
+.card .k{font-size:13px;color:var(--ash)}
+.card h3{font:400 30px/1 var(--serif)}
+.card p{color:var(--ash);font-size:15px}
+.card a{margin-top:auto;font-size:14px}
+@media (max-width:860px){.cards{grid-template-columns:1fr 1fr}}@media (max-width:560px){.cards{grid-template-columns:1fr}}
+
+/* música */
+.mus{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.rel{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:14px;text-decoration:none;transition:border-color 180ms ease}
+.rel:hover{border-color:var(--fire)}
+.rel img{width:120px;aspect-ratio:1;object-fit:cover;border-radius:10px}
+.rel b{display:block;font:400 26px/1.05 var(--serif)}
+.rel span{color:var(--ash);font-size:14px}
+@media (max-width:760px){.mus{grid-template-columns:1fr}}
+
+/* fotos de prensa */
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.pgrid a{position:relative;display:block;overflow:hidden;border-radius:6px;aspect-ratio:2/3;background:#000}
+.pgrid a.w{grid-column:span 2;aspect-ratio:auto}
+.pgrid img{width:100%;height:100%;object-fit:cover;transition:transform 600ms var(--ease-out)}
+.pgrid span{position:absolute;left:10px;bottom:10px;font-size:12px;background:rgba(10,8,7,.7);padding:4px 9px;border-radius:999px;opacity:0;transition:opacity 180ms ease}
+@media (hover:hover) and (pointer:fine){.pgrid a:hover img{transform:scale(1.04)}.pgrid a:hover span{opacity:1}}
+@media (hover:none){.pgrid span{opacity:1}}
+@media (max-width:760px){.pgrid{grid-template-columns:1fr 1fr}}
+
+/* agenda corta */
+.next{display:grid;gap:0;border-top:1px solid var(--line)}
+.ev{display:grid;grid-template-columns:110px 1fr auto;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}
+.ev .d{font:400 30px/1 var(--serif);font-variant-numeric:tabular-nums}
+.ev .d small{display:block;font:500 12px var(--body);color:var(--ash);margin-top:4px}
+.ev .t{font:400 21px/1.2 var(--serif)}.ev .t small{display:block;font:400 14px var(--body);color:var(--ash)}
+.ev a{font-size:14px;border:1px solid var(--bone);border-radius:999px;padding:8px 14px;text-decoration:none;white-space:nowrap}
+@media (max-width:560px){.ev{grid-template-columns:70px 1fr}.ev a{grid-column:2;justify-self:start}}
+
+/* booking */
+.book{position:relative;overflow:hidden;padding:16vh 0 10vh;margin-top:12vh;background:#e8061c;color:var(--ink);isolation:isolate}
+.book::before{content:"";position:absolute;inset:0;z-index:-1;background:url(tx/satin-red.jpg) center/cover;mix-blend-mode:multiply;opacity:.1}
+.book h2{font:400 clamp(64px,11vw,160px)/.85 var(--serif);letter-spacing:-.045em}
+.book h2 span{font-style:italic;display:block;padding-left:.6em}
+.book .lead{max-width:46ch;margin:28px 0 36px;font-size:17px;font-weight:500}
+.contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ct{background:var(--ink);color:var(--bone);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:6px}
+.ct small{color:var(--ash);font-size:13px}
+.ct b{font:400 24px/1.15 var(--serif);word-break:break-word}
+.ct .acts{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.ct .acts a,.ct .acts button{font:600 13px var(--body);border:1px solid var(--line);background:none;color:var(--bone);border-radius:999px;padding:7px 13px;text-decoration:none;cursor:pointer;transition:border-color 180ms ease,transform 160ms var(--ease-out)}
+.ct .acts a:hover,.ct .acts button:hover{border-color:var(--fire)}
+.ct .acts button:active{transform:scale(.97)}
+.socials{display:flex;gap:18px;flex-wrap:wrap;margin-top:30px;font-weight:600}
+.book .upd{margin-top:24px;font-size:13px;opacity:.75}
+@media (max-width:860px){.contacts{grid-template-columns:1fr}}
+footer{padding:28px 0 36px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--ash);font-size:14px}
+footer .s{font:italic 400 22px var(--serif);color:var(--bone)}
+.toast{position:fixed;left:50%;bottom:24px;z-index:95;background:var(--bone);color:var(--ink);padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px;transform:translate(-50%,140%);transition:transform 300ms var(--ease-out)}
+.toast{visibility:hidden;transform:translate(-50%,200%)}.toast.on{visibility:visible;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.grain,.mq{animation:none}.pgrid img,.btn,.toast{transition:none}}
+.card{position:relative;overflow:hidden}.card::before{content:"";position:absolute;inset:0;background:url(tx/satin-black.jpg) center/900px;opacity:.18;pointer-events:none}.card>*{position:relative}
+
+
+/* === Onda tapa de revista === */
+.hero{align-items:end}
+.hero .bg img{object-position:50% 41%;filter:contrast(1.12) saturate(1.15) brightness(.9)}
+
+.hero .bg::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 45% 55% at 50% 55%,rgba(227,50,28,.35),transparent 70%);mix-blend-mode:screen}
+.hero::after{background:linear-gradient(180deg,rgba(10,8,7,.75) 0%,rgba(10,8,7,.15) 30%,rgba(10,8,7,0) 55%,var(--ink) 100%)}
+.hero .splat{display:none}
+.mast{position:absolute;left:0;right:0;top:clamp(70px,9vh,110px);z-index:0;text-align:center;padding:0 2vw}
+.kicker{font:400 clamp(16px,1.6vw,24px)/1 var(--cond);text-transform:uppercase;letter-spacing:.32em;color:var(--bone);margin-bottom:.3em;position:relative;z-index:3}
+.hero h1{font:400 16.6vw/.86 var(--display);letter-spacing:-.012em;text-transform:uppercase;color:#c41f12;white-space:nowrap;text-shadow:none}
+.hero h1 span{display:inline;font-style:normal;padding:0}
+.corners{display:flex;justify-content:space-between;padding:0 1.5vw;margin-top:.6vw;font:300 clamp(18px,2.4vw,36px)/1 var(--cond);text-transform:uppercase;letter-spacing:.06em;position:relative;z-index:3}
+.cut{position:absolute;inset:0;z-index:1;pointer-events:none}
+.cut img{width:100%;height:100%;object-fit:cover;object-position:50% 41%;filter:contrast(1.12) saturate(1.15) brightness(.9)}
+.hero .wrap{position:relative;z-index:2}
+.hero-in{max-width:460px;padding-bottom:8vh}
+.hero .lede{font:500 clamp(18px,1.6vw,22px)/1.35 var(--body);margin:10px 0 22px}
+.kit{font:400 13px var(--cond);text-transform:uppercase;letter-spacing:.2em;margin:0}
+.code{position:absolute;right:max(24px,4vw);bottom:8vh;background:var(--bone);color:var(--ink);padding:8px 10px 6px;display:grid;gap:4px;justify-items:center;font:400 11px var(--cond);letter-spacing:.12em}
+.code i{display:block;width:120px;height:34px;background:repeating-linear-gradient(90deg,var(--ink) 0 2px,transparent 2px 4px,var(--ink) 4px 5px,transparent 5px 8px,var(--ink) 8px 11px,transparent 11px 12px)}
+@media (max-width:760px){
+  .hero{min-height:max(720px,100svh)}
+  .hero h1{font-size:37vw;line-height:.84;white-space:normal}
+  .hero h1 span{display:block}
+  .hero .bg img,.cut img{object-position:54% 30%}
+  .mast{top:84px}
+  .code{display:none}
+  .corners{display:none}
+  .hero-in{padding-bottom:6vh}
+}
+.btn{border-radius:0}.btn.f{background:var(--fire);border-color:var(--fire);color:#fff}
+/* títulos y piezas en la letra nueva */
+.logo{font:400 24px var(--display)!important;text-transform:uppercase;letter-spacing:.01em}
+.sh h2{font:400 clamp(56px,9vw,132px)/1 var(--display);padding-top:.14em;letter-spacing:-.01em;text-transform:uppercase;color:#c41f12}
+.sh h2::after{display:none}
+.sh .n{font:400 15px var(--cond);letter-spacing:.14em}
+.fig b{font-family:var(--display);letter-spacing:0}
+.row .t{font:400 clamp(22px,2.2vw,30px)/1.05 var(--display);text-transform:uppercase;letter-spacing:.01em}
+.mq{font:400 clamp(22px,2.6vw,32px) var(--display);text-transform:uppercase;letter-spacing:.02em}
+.rel b{font-family:var(--display);text-transform:uppercase;font-weight:400}
+.row.hl .t::after{font-family:var(--cond);letter-spacing:.1em;text-transform:uppercase}
+.book h2{font:400 clamp(64px,11vw,160px)/.92 var(--display);letter-spacing:-.01em;text-transform:uppercase;color:var(--ink);padding-top:.1em}.book h2 span{font-style:normal;padding-left:0}footer .s{font:400 22px var(--display);text-transform:uppercase}
+
+/* === Letras de luz con grano === */
+.hero h1{font:800 clamp(64px,13.2vw,230px)/.95 var(--display)!important;letter-spacing:-.02em!important;color:#fff!important;white-space:normal!important;text-transform:uppercase;position:relative;isolation:isolate;text-shadow:0 0 1px rgba(0,0,0,.55),0 0 6px rgba(0,0,0,.35)}
+.hero h1 span{display:block!important}
+.hero h1::before,.hero h1::after{content:"Valen\A Grille";white-space:pre;position:absolute;inset:0;z-index:-1;color:#fff;pointer-events:none;}
+.hero h1::before{display:none}
+.hero h1::after{display:none}
+.hero .dim{position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 60% 48% at 50% 30%,rgba(5,3,3,.9),rgba(5,3,3,.6) 55%,rgba(5,3,3,0) 100%)}
+.hero .grain{position:absolute;inset:0;z-index:3;pointer-events:none;background:url(tx/grain.png);mix-blend-mode:overlay;opacity:.28}
+.sh h2{font-weight:800!important;font-size:clamp(40px,6.4vw,96px)!important;color:#fff!important;letter-spacing:-.02em!important;text-shadow:0 0 .35em rgba(255,255,255,.25)}
+.logo{font:800 18px var(--display)!important;letter-spacing:-.01em}
+.row .t{font:700 clamp(16px,1.5vw,21px)/1.2 var(--display)!important;letter-spacing:-.01em!important}
+.mq{font:700 clamp(18px,2vw,26px) var(--display)!important}
+.fig b{font-weight:800}
+.book h2{font:800 clamp(48px,8vw,124px)/.95 var(--display)!important;letter-spacing:-.02em!important}
+@media (max-width:760px){.hero h1{font-size:19vw!important}}
+
+/* === Estela de luz que baja por la página === */
+main.has-trail{position:relative}
+.hero h1{font-size:clamp(48px,7.4vw,140px)!important;white-space:nowrap!important}
+.hero h1 span{display:inline!important}
+.trail-h{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none;mix-blend-mode:screen}
+.trail-p{position:absolute;left:0;width:100%;z-index:0;pointer-events:none;mix-blend-mode:screen;opacity:.9}
+.strip,.hero+.strip+.wrap{position:relative}
+.strip{background:rgba(21,16,14,.55)!important}
+.trail-h,.trail-p{-webkit-mask:linear-gradient(#000 calc(100% - var(--hide,0px) - 160px),transparent calc(100% - var(--hide,0px)));mask:linear-gradient(#000 calc(100% - var(--hide,0px) - 160px),transparent calc(100% - var(--hide,0px)))}
+@media (max-width:760px){.hero h1{font-size:19vw!important;white-space:normal!important}.hero h1 span{display:block!important}}
+
+/* portada roja */
+.hero{background:linear-gradient(90deg,#e0001c 0%,#e3061c 30%,#d0141c 62%,#b0121a 100%)!important}
+.hero .bg img,.cut img{position:absolute!important;inset:auto!important;top:7%!important;left:50%!important;height:108%!important;width:auto!important;max-width:none!important;object-fit:contain!important;transform:translateX(-50%)!important;filter:saturate(1.45) contrast(1.06) brightness(1.04)!important}
+.hero .bg img{-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)!important;mask:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)!important}
+.hero::after{background:linear-gradient(180deg,#050303 0%,rgba(5,3,3,.92) 14%,rgba(5,3,3,.55) 30%,rgba(5,3,3,0) 52%,rgba(10,8,7,0) 66%,var(--ink) 100%)!important}
+.hero h1{color:#fff!important;text-shadow:none!important}
+.kicker{color:#fff!important}
+.trail-h{mix-blend-mode:normal;opacity:1;-webkit-mask:none!important;mask:none!important}
+.hero .grain{display:none!important}
+body>.grain,.grain{transition:opacity .6s ease}
+body.on-hero>.grain{opacity:0!important}
+.trail-p{opacity:.38}
+.hero .grain{opacity:.18}
+@media (max-width:760px){.hero .bg img,.cut img{height:auto!important;width:150vw!important;top:150px!important}}
+main>section:not(.hero),main>.strip{position:relative;z-index:1}
+@keyframes flarebr{0%{transform:scaleX(.02) scaleY(.85);opacity:0}22%{opacity:1}30%,70%{transform:scaleX(1) scaleY(1);opacity:1}92%{opacity:0}100%{transform:scaleX(.02) scaleY(.85);opacity:0}}
+.book{background:#5c0710!important;color:var(--bone)!important}.book::before{opacity:.18!important}.book h2{color:#fff!important}.book .lead,.book p,.book a{color:var(--bone)!important}.ct{background:rgba(10,4,5,.7)!important;border:1px solid rgba(239,229,214,.12)}
+</style>
+</head>
+<body>
+<a class="skip" href="#booking">Ir a booking</a>
+<div class="grain" aria-hidden="true"></div>
+<div class="leak" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<header><div class="wrap bar">
+  <a class="logo" href="#top" translate="no">Valen Grille</a>
+  <nav aria-label="Secciones"><a href="#bio">Bio</a><a href="#set">Set</a><a href="#fotos">Fotos</a><a class="btn f" href="#booking">Booking</a></nav>
+</div></header>
+
+<main id="top" class="has-trail">
+<canvas class="trail-p" aria-hidden="true"></canvas>
+
+<section class="hero" aria-label="Valen Grille">
+  <div class="bg"><img src="img/st-brazos.jpg" alt="Retrato de Valen Grille con pañuelo de cadenas, lentes ovalados y brazos cruzados sobre fondo rojo" fetchpriority="high"></div>
+  <canvas class="trail-h" aria-hidden="true"></canvas>
+  <div class="mast">
+    <p class="kicker">Press kit</p>
+    <h1 translate="no" aria-label="Valen Grille"><span>Valen</span> <span>Grille</span></h1>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cut" aria-hidden="true"><img src="img/st-brazos-cut.webp" alt=""></div>
+  <div class="wrap"><div class="hero-in">
+    <p class="kit">De Mendoza, radicado en Buenos Aires</p>
+    <p class="lede">Productor, multiinstrumentista y DJ. Electrónica melódica con una guitarra en vivo arriba de la mezcla.</p>
+    <div class="btns"><a class="btn f" href="https://wa.me/5492975201908?text=Buenas%20Kiara%2C%20estuve%20viendo%20el%20press%20kit%20de%20Valen%20Grille%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s." target="_blank" rel="noopener">Contratar a Valen Grille</a><a class="btn" href="#fotos">Fotos de prensa</a></div>
+  </div></div>
+</section>
+
+<div class="strip" aria-label="Escenarios"><div class="mq" aria-hidden="true">
+  <span>Palacio Alsina</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Tokyo, Not Welcome</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Sawyer Institute</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Elements</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Niceto</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Café Berlín</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Paraguay</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg>
+  <span>Palacio Alsina</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Tokyo, Not Welcome</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Sawyer Institute</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Elements</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Niceto</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Café Berlín</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg><span>Paraguay</span><svg class="st" viewBox="0 0 20 20"><path d="M10 0c.6 6 3.4 9.4 10 10-6.6.6-9.4 4-10 10-.6-6-3.4-9.4-10-10 6.6-.6 9.4-4 10-10Z" fill="currentColor"/></svg>
+</div></div>
+
+
+<!-- 01 BIO -->
+<section class="sec" id="bio"><div class="wrap">
+  <div class="sh"><span class="n">01 / 06</span><h2>Bio</h2></div>
+  <div class="body bio">
+    <div>
+      <p class="short" id="bioShort">Valen Grille es productor, multiinstrumentista y DJ. Es de General Alvear, Mendoza, y se vino a Buenos Aires a estudiar producción musical, carrera en la que ya se recibió. Hoy lleva varios proyectos en simultáneo, todos dedicados a la música. Sus instrumentos principales son la guitarra y la voz. Además, toca bajo, teclados y sintetizadores. Por ahora su formato en vivo es un DJ set con guitarra: house melódico con una guitarra eléctrica en vivo arriba de la mezcla, entre la pista y el rock de atmósferas. Produce sus propios tracks en Ableton y el próximo paso es llevarlos a un live set. Es compositor de Diván Grille y forma parte de dos productoras de música electrónica, Not Welcome y Elements. Debutó como DJ en noviembre de 2026 en Tokyo y cinco días después volvió a tocar en Sawyer Institute.</p>
+      <div class="tools"><button class="btn" type="button" data-copy="#bioShort">Copiar bio corta</button></div>
+      <details>
+        <summary><span class="pl" aria-hidden="true">+</span>Leer la historia completa</summary>
+        <div class="full">
+          <p>Valen es de General Alvear, Mendoza, y empezó en la música desde la guitarra, la voz y la composición, y con los años sumó el bajo, los teclados y los sintetizadores. Se vino a Buenos Aires a estudiar producción musical, carrera en la que ya se recibió, y desde entonces lleva varios proyectos en simultáneo, todos dedicados a la música. Con Diván Grille, una banda de cinco integrantes, sacó un primer disco conceptual, tocó en Niceto y Café Berlín, salió de gira por Buenos Aires y Mar del Plata y llevó su música a Paraguay en 2025.</p>
+          <p>En paralelo entró a la noche electrónica desde adentro y hoy forma parte de dos productoras: Elements, donde es host desde 2024, y Not Welcome, en Tokyo, donde desde marzo de 2026 arma públicas, propone DJs y piensa la cabina y la temática de cada fecha. En noviembre de 2026 tocó la guitarra en vivo sobre el set de Audioiko en Palacio Alsina, y una semana después debutó como DJ con su propio set híbrido en Not Welcome. El jueves 26 de noviembre volvió a la cabina en Sawyer Institute, en Buenos Aires.</p>
+          <p>Su sonido viene de Adriatique, RÜFÜS DU SOL y WhoMadeWho: música agradable que no suene a plástico. Produce sus propios tracks en Ableton, con la idea de pasar del DJ set a un live set con su música. Hoy también produce su álbum solista, <i>El Caminante Eterno</i>, y desarrolla su marca de ropa con el mismo nombre que su proyecto.</p>
+        </div>
+      </details>
+    </div>
+    <figure><img src="img/live-glasses.jpg" alt="Valen Grille de frente, acomodándose los lentes, con guitarra blanca en el escenario" loading="lazy" width="1100" height="1650"><figcaption>Palacio Alsina, noviembre 2026</figcaption></figure>
+  </div>
+</div></section>
+
+<!-- 02 SET -->
+<section class="sec" id="set"><div class="wrap">
+  <div class="sh"><span class="n">02 / 06</span><h2>El set</h2></div>
+  <div class="body set">
+    <div class="vbox"><video id="v1" src="img/reel-alsina.mp4" poster="img/reel-alsina-poster.jpg" autoplay muted loop playsinline aria-label="Video: Valen Grille tocando guitarra en vivo frente a una pantalla roja"></video>
+      <button class="vctl" type="button" aria-label="Pausar video" data-v="v1"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pa" d="M5 3v10M11 3v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="pl2" d="M5 3l8 5-8 5z" fill="currentColor"/></svg></button></div>
+    <div>
+      <p class="intro">Una cabina de DJ con una guitarra eléctrica arriba. Los temas se mezclan como en un set de club y la guitarra entra en los momentos altos, en tiempo real.</p>
+      <dl>
+        <div><dt>Formato</dt><dd>DJ set híbrido con guitarra en vivo</dd></div>
+        <div><dt>Género</dt><dd>Melodic house, progressive, indie dance</dd></div>
+        <div><dt>Duración</dt><dd>De 60 a 120 minutos</dd></div>
+        <div><dt>Para</dt><dd>Clubes, warm up, sunset y eventos de marca</dd></div>
+        <div><dt>Rider</dt><dd>Cabina estándar más una entrada de línea para guitarra</dd></div>
+      </dl>
+    </div>
+  </div>
+</div></section>
+
+<!-- 03 TOCÓ EN -->
+<section class="sec" id="escenarios"><div class="wrap">
+  <div class="sh"><span class="n">03 / 06</span><h2>Tocó en</h2></div>
+  <div class="body rows">
+    <div class="row"><span class="y">26.11.26</span><span class="t">Sawyer Institute</span><span class="p">Buenos Aires</span><span class="r">DJ set con guitarra</span></div>
+    <div class="row hl"><span class="y">21.11.26</span><span class="t">Not Welcome &amp; Break &amp; Sweet</span><span class="p">Tokyo, Buenos Aires</span><span class="r">DJ set híbrido</span></div>
+    <div class="row"><span class="y">2026</span><span class="t">Palacio Alsina, con Audioiko</span><span class="p">Buenos Aires</span><span class="r">Guitarra en vivo</span></div>
+    <div class="row"><span class="y">2026</span><span class="t">Café Berlín</span><span class="p">Buenos Aires</span><span class="r">Con Diván Grille</span></div>
+    <div class="row"><span class="y">2026</span><span class="t">Gira Diván Grille</span><span class="p">Buenos Aires y Mar del Plata</span><span class="r">Con Diván Grille</span></div>
+    <div class="row"><span class="y">2025</span><span class="t">Paraguay</span><span class="p">Gira internacional</span><span class="r">Con Diván Grille</span></div>
+    <div class="row"><span class="y">—</span><span class="t">Niceto</span><span class="p">Buenos Aires</span><span class="r">Con Diván Grille</span></div>
+  </div>
+</div></section>
+
+<!-- 04 MÚSICA -->
+<section class="sec" id="musica"><div class="wrap">
+  <div class="sh"><span class="n">04 / 06</span><h2>Música</h2></div>
+  <div class="body mus">
+    <a class="rel" href="https://instagram.com/divangrille"><img src="img/ig05.jpg" alt=""><div><b>Diván Grille</b><span>Primer disco conceptual. Compositor y guitarra. En todas las plataformas.</span></div></a>
+    <div class="rel"><img src="img/caminante.jpg" alt=""><div><b>El Caminante Eterno</b><span>Álbum solista de diez canciones, en producción. Rock de atmósferas voladoras.</span></div></div>
+  </div>
+</div></section>
+
+<!-- 06 FOTOS -->
+<section class="sec" id="fotos"><div class="wrap">
+  <div class="sh"><span class="n">05 / 06</span><h2>Fotos de prensa</h2></div>
+  <div class="body">
+    <p class="muted small" style="margin-bottom:18px">Tocá una foto para abrirla en tamaño completo. Si la publicás, mencioná a @valen.grille.</p>
+    <div class="pgrid">
+      <a href="img/st-brazos.jpg" target="_blank" rel="noopener"><img src="img/st-brazos-t.jpg" alt="Retrato con pañuelo de cadenas, lentes ovalados y brazos cruzados sobre fondo rojo" loading="lazy"><span>Estudio</span></a>
+      <a href="img/st-portrait.jpg" target="_blank" rel="noopener"><img src="img/st-portrait-t.jpg" alt="Retrato con rulos y lentes ovalados sobre fondo rojo" loading="lazy"><span>Estudio</span></a>
+      <a href="img/st-cuclillas.jpg" target="_blank" rel="noopener"><img src="img/st-cuclillas-t.jpg" alt="En cuclillas con camisa de satén y borcegos, fondo rojo" loading="lazy"><span>Estudio</span></a>
+      <a href="img/st-suelo.jpg" target="_blank" rel="noopener"><img src="img/st-suelo-t.jpg" alt="Sentado en el piso con la suela del borcego al frente, fondo rojo" loading="lazy"><span>Estudio</span></a>
+      <a href="img/st-brazos.jpg" target="_blank" rel="noopener"><img src="img/lv-logo-t.jpg" alt="Con guitarra blanca bajo el logo de la fecha" loading="lazy"><span>En vivo</span></a>
+      <a href="img/lv-contra.jpg" target="_blank" rel="noopener"><img src="img/lv-contra-t.jpg" alt="Contrapicado con guitarra bajo balcones de hierro y pantallas" loading="lazy"><span>En vivo</span></a>
+      <a href="img/lv-rodilla.jpg" target="_blank" rel="noopener"><img src="img/lv-rodilla-t.jpg" alt="De rodilla en el escenario, de espaldas al público" loading="lazy"><span>En vivo</span></a>
+      <a href="img/lv-publico.jpg" target="_blank" rel="noopener"><img src="img/lv-publico-t.jpg" alt="De espaldas frente al público, con luces rojas" loading="lazy"><span>En vivo</span></a>
+    </div>
+  </div>
+</div></section>
+
+
+<!-- 07 BOOKING -->
+<section class="book" id="booking"><div class="wrap">
+  <p style="font-size:14px;margin-bottom:16px">06 / 06</p>
+  <h2>Contratar a <span>Valen Grille</span></h2>
+  <p class="lead">Para clubes, festivales, eventos de marca y shows con guitarra en vivo. Escribí con fecha, lugar y formato, y te respondo con disponibilidad.</p>
+  <div class="contacts">
+    <div class="ct"><small>Booking y management (Kiara Stenvers)</small><b>WhatsApp</b><span class="muted small" id="wa">+54 9 2975 20-1908</span><div class="acts"><a href="https://wa.me/5492975201908?text=Buenas%20Kiara%2C%20estuve%20viendo%20el%20press%20kit%20de%20Valen%20Grille%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s.">Escribir</a><button type="button" data-copy="#wa">Copiar</button></div></div>
+    <div class="ct"><small>Prensa y redes</small><b>Instagram</b><span class="muted small" id="ig">@valen.grille</span><div class="acts"><a href="https://instagram.com/valen.grille">Abrir</a><button type="button" data-copy="#ig">Copiar</button></div></div>
+    <div class="ct"><small>Fechas y entradas</small><b>Linktree</b><span class="muted small" id="lt">linktr.ee/valengrille</span><div class="acts"><a href="https://linktr.ee/valengrille">Abrir</a><button type="button" data-copy="#lt">Copiar</button></div></div>
+  </div>
+  <div class="socials"><a href="https://instagram.com/valen.grille">Instagram</a><a href="https://instagram.com/divangrille">Diván Grille</a><a href="https://chat.whatsapp.com/DGvznuKSt2NF7fkmHlx6zO">Comunidad de fechas</a><a href="cv.html">CV completo</a></div>
+  <p class="upd">Actualizado en noviembre de 2026.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span class="s" translate="no">Valen Grille</span><span>De Mendoza, radicado en Buenos Aires</span></div></footer>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),tt;
+  function say(m){toast.textContent=m;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('on')},1800)}
+  [].forEach.call(document.querySelectorAll('[data-copy]'),function(b){b.addEventListener('click',function(){
+    var t=document.querySelector(b.dataset.copy).textContent.trim();
+    try{navigator.clipboard.writeText(t).then(function(){say('Copiado')},function(){say(t)})}catch(e){say(t)}})});
+  [].forEach.call(document.querySelectorAll('.vctl'),function(b){var v=document.getElementById(b.dataset.v);
+    function sync(){b.classList.toggle('paused',v.paused);b.setAttribute('aria-label',v.paused?'Reproducir video':'Pausar video')}
+    b.addEventListener('click',function(){if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause();sync()});
+    v.addEventListener('play',sync);v.addEventListener('pause',sync);sync()});
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)[].forEach.call(document.querySelectorAll('video'),function(v){v.pause()});
+  var TODAY=(function(){try{return new Intl.DateTimeFormat('en-CA',{timeZone:'America/Argentina/Buenos_Aires'}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}})();
+})();
+</script>
+
+<script>
+(()=>{
+const hero=document.querySelector('.hero'),h1=hero&&hero.querySelector('h1'),ch=hero&&hero.querySelector('.trail-h'),cp=document.querySelector('.trail-p'),main=document.querySelector('main');
+if(!h1||!ch||!cp)return;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pal=[[0,0,0,0],[.15,110,0,0],[.35,200,4,4],[.55,255,24,12],[.72,255,90,40],[.86,255,170,120],[1,255,236,218]];
+function col(v){v=Math.max(0,Math.min(1,v));for(let i=1;i<pal.length;i++){if(v<=pal[i][0]){const a=pal[i-1],b=pal[i],f=(v-a[0])/(b[0]-a[0]);return[a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f,a[3]+(b[3]-a[3])*f]}}return pal[pal.length-1].slice(1)}
+let geo=null;
+function build(){
+  const S=.5,hr=hero.getBoundingClientRect(),mr=main.getBoundingClientRect(),book=document.getElementById('booking');
+  const W=Math.ceil(hr.width*S),heroH=hr.height;
+  const endY=(book?book.getBoundingClientRect().top-mr.top:heroH*4);
+  const H=Math.ceil(endY*S);
+  // profile from the last line of the name
+  const r=document.createRange();r.selectNodeContents(h1);const rects=[...r.getClientRects()].filter(x=>x.width>2);
+  const last=rects.reduce((a,b)=>b.bottom>a.bottom?b:a);const line=rects.filter(x=>Math.abs(x.bottom-last.bottom)<4);
+  const lx=Math.min(...line.map(x=>x.left))-hr.left,lw=Math.max(...line.map(x=>x.right))-hr.left-lx,lt=Math.min(...line.map(x=>x.top))-hr.top,lb=last.bottom-hr.top;
+  const cs=getComputedStyle(h1),spans=[...h1.querySelectorAll('span')];
+  const tc=document.createElement('canvas');tc.width=Math.ceil(hr.width);tc.height=Math.ceil(lb-lt+40);const t=tc.getContext('2d');
+  t.font=cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;t.fillStyle='#fff';t.textBaseline='top';
+  if('letterSpacing' in t)t.letterSpacing=cs.letterSpacing;
+  const txt=spans.filter(sp=>{const b=sp.getBoundingClientRect();return Math.abs(b.bottom-last.bottom)<cs.fontSize.replace('px','')*.6}).map(sp=>sp.textContent.toUpperCase()).join(' ')||h1.textContent.toUpperCase();
+  const mw=t.measureText(txt).width;t.fillText(txt,lx+(lw-mw)/2,4);
+  const id=t.getImageData(0,0,tc.width,tc.height).data;
+  // glyph vertical extent
+  let top=tc.height,bot=0;for(let y=0;y<tc.height;y++){for(let x=0;x<tc.width;x+=3){if(id[(y*tc.width+x)*4+3]>128){if(y<top)top=y;if(y>bot)bot=y;break}}}
+  const from=Math.floor(bot-(bot-top)*.16);
+  const prof=new Float32Array(W);
+  for(let x=0;x<W;x++){const X=Math.floor(x/S);let m=0,c=0;for(let y=from;y<=bot;y++){m+=id[(y*tc.width+X)*4+3];c++}prof[x]=Math.pow(m/c/255,1.4)}
+  {const tmp=new Float32Array(W);for(let k=0;k<3;k++){for(let x=1;x<W-1;x++)tmp[x]=(prof[x-1]+prof[x]*2+prof[x+1])/4;prof.set(tmp)}}
+  const cx=(lx+lw/2)*S,y0=Math.round((lt+(bot-4))*S),hH=heroH*S;
+  const TX=document.documentElement.dataset.tx||'gg',GO=TX==='goteo'||TX==='gg',GR=TX==='grano'||TX==='gg';const hsh=x=>{const v=Math.sin(x*12.9898)*43758.5453;return v-Math.floor(v)};
+  const out=new ImageData(W,H),o=out.data,row=new Float32Array(W),pre=new Float32Array(W+1);
+  for(let y=y0;y<H;y++){
+    const u=(y-y0)/hH,uu=Math.min(u,1),sc=GO?1+.08*uu:1+1.3*Math.pow(uu,1.8)+.25*Math.max(0,u-1),rad=GO?Math.max(1,Math.round(2+3*uu)):Math.max(2,Math.round(2+15*Math.pow(uu,.9)+5*Math.max(0,u-1))),amp=Math.pow(1/(1+.9*Math.min(u,1)),1.1)/(1+.22*Math.max(0,u-1))*Math.min(1,(y-y0+2)/6);
+    for(let x=0;x<W;x++){const sx=(x-cx)/sc+cx;const i=sx|0;row[x]=(i>=0&&i<W-1)?prof[i]+(prof[i+1]-prof[i])*(sx-i):0}
+    pre[0]=0;for(let x=0;x<W;x++)pre[x+1]=pre[x]+row[x];
+    const tealMix=Math.min(1,u/1.4),boost=1+Math.min(1.6,Math.max(0,u-.7)*.9);
+    for(let x=0;x<W;x++){const a=Math.max(0,x-rad),b=Math.min(W,x+rad+1);let v=(pre[b]-pre[a])/(b-a)*amp;
+      
+      v*=boost;let c=col(Math.min(1,v*1.15));const tv=Math.min(1,v*1.5);c=[c[0]*(1-tealMix)+235*tv*tealMix,c[1]*(1-tealMix)+10*tv*tealMix,c[2]*(1-tealMix)+8*tv*tealMix];
+      const k=(y*W+x)*4;o[k]=c[0];o[k+1]=c[1];o[k+2]=c[2];let al=Math.min(255,Math.pow(v,1.1)*1.25*255);
+      if(TX==='lineas'){al*=(y%4<2)?1:.15}
+      if(GO){const len=.35+hsh(Math.round((x-cx)/sc/3))*2.2;if(u>len)al*=Math.max(0,1-(u-len)*6)}
+      if(GR){al=Math.random()<Math.min(1,al/255*1.6)?Math.min(255,al*1.8+60):0}
+      o[k+3]=al}
+  }
+  const big=document.createElement('canvas');big.width=W;big.height=H;big.getContext('2d').putImageData(out,0,0);
+  const hpx=Math.ceil(hH);
+  
+  const restH=Math.max(1,H-hpx);cp.width=W;cp.height=restH;cp.style.top=heroH+'px';cp.style.height=(restH/S)+'px';
+  const g2=cp.getContext('2d');g2.filter=TX?'none':'blur(4px)';g2.drawImage(big,0,hpx,W,restH,0,0,W,restH);
+  geo={heroH,restPx:restH/S,y0:y0/S};upd();
+}
+let cur=null,raf=0;
+function paint(r){cp.style.setProperty('--hide',Math.max(0,geo.restPx-(r-geo.heroH))+'px')}
+function step(){raf=0;const target=geo.heroH*.98+scrollY*.95;if(cur===null)cur=target;cur+=(target-cur)*.035;paint(cur);if(Math.abs(target-cur)>.5)raf=requestAnimationFrame(step)}
+function upd(){if(!geo)return;
+  if(reduce){cp.style.setProperty('--hide','0px');return}
+  if(!raf)raf=requestAnimationFrame(step);
+}
+let tm;const go=()=>{clearTimeout(tm);tm=setTimeout(build,150)};
+(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{build();addEventListener('resize',go);const hd=document.querySelector('header');const gz=()=>{document.body.classList.toggle('on-hero',scrollY<hero.offsetHeight*.7);hd&&hd.classList.toggle('solid',scrollY>hero.offsetHeight-80)};gz();addEventListener('scroll',()=>{upd();gz()},{passive:true})});
+})();
+</script>
+<script>(()=>{
+const hero=document.querySelector('.hero'),h1=hero.querySelector('h1'),ch=hero.querySelector('.trail-h');
+const PICK=window.PICK||[1,8,10];
+const pal=[[0,0,0,0],[.12,70,20,150],[.26,40,110,255],[.4,90,60,230],[.52,235,40,70],[.64,255,120,40],[.78,90,8,8],[.9,20,6,6],[1,13,6,6]];
+function col(v){v=Math.max(0,Math.min(1,v));for(let i=1;i<pal.length;i++){if(v<=pal[i][0]){const a=pal[i-1],b=pal[i],f=(v-a[0])/(b[0]-a[0]);return[a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f,a[3]+(b[3]-a[3])*f,a[4]===undefined?0:0]}}return pal[pal.length-1].slice(1)}
+function go(){
+ const S=.5,hr=hero.getBoundingClientRect(),W=Math.ceil(hr.width*S),H=Math.ceil(hr.height*S);
+ const cs=getComputedStyle(h1),spans=[...h1.querySelectorAll('span')];
+ const T=[[0,1],[1,2],[1,4]],L=[];
+ for(const [si,ci] of T){const sp=spans[si];if(!sp)continue;const tn=sp.firstChild;if(!tn||tn.length<=ci)continue;const rr=document.createRange();rr.setStart(tn,ci);rr.setEnd(tn,ci+1);const b=rr.getBoundingClientRect();
+  const tc=document.createElement('canvas');tc.width=Math.ceil(b.width)+4;tc.height=Math.ceil(b.height)+4;const t=tc.getContext('2d');t.font=cs.fontWeight+' '+cs.fontSize+' '+cs.fontFamily;t.textBaseline='top';t.fillStyle='#fff';t.fillText(tn.data[ci].toUpperCase(),1,1);
+  const id=t.getImageData(0,0,tc.width,tc.height).data;let top=tc.height,bot=0;for(let y=0;y<tc.height;y++)for(let x=0;x<tc.width;x++)if(id[(y*tc.width+x)*4+3]>128){top=Math.min(top,y);bot=Math.max(bot,y)}
+  const p=new Float32Array(W);const lx=b.left-hr.left;for(let x=0;x<W;x++){const X=Math.floor(x/S-lx);if(X<0||X>=tc.width)continue;let m=0,c=0;for(let y=top;y<=bot;y++){m+=id[(y*tc.width+X)*4+3];c++}p[x]=c?Math.min(1,m/c/255*1.6):0}
+  L.push({p,c:(lx+b.width/2)*S,ym:(b.top-hr.top+(top+bot)/2)*S,line:Math.round(b.top)})}
+ const lines={};for(const l of L){(lines[l.line]=lines[l.line]||new Float32Array(W));const a=lines[l.line];for(let q=0;q<W;q++)a[q]=Math.max(a[q],l.p[q])}
+ for(const l of L)l.pa=lines[l.line];
+ const out=new ImageData(W,H),o=out.data;
+ for(let y=0;y<H;y++){for(let x=0;x<W;x++){let v=0;
+   for(const l of L){const up=y<l.ym,u=Math.abs(y-l.ym)/(up?l.ym:(H-l.ym));if(u>=1)continue;const tap=Math.max(.04,1-Math.pow(u,1.25)),amp=Math.pow(1-u,.6);const sx=l.c+(x-l.c)/tap,i=sx|0;if(i>=0&&i<W-1&&Math.abs(x-l.c)<90){const w=l.pa[i]*amp;if(w>v)v=w}}
+   v*=.9+.1*Math.sin(x*.7);
+   const cc=col(v),k=(y*W+x)*4;o[k]=cc[0];o[k+1]=cc[1];o[k+2]=cc[2];o[k+3]=Math.min(255,v*1.5*255)}}
+ const big=document.createElement('canvas');big.width=W;big.height=H;big.getContext('2d').putImageData(out,0,0);
+ ch.width=W;ch.height=H;const g=ch.getContext('2d');g.clearRect(0,0,W,H);g.filter='blur(1px)';g.drawImage(big,0,0);g.filter='blur(6px)';g.globalAlpha=.45;g.globalCompositeOperation='lighter';g.drawImage(big,0,0);
+ 
+}
+let tm;const again=()=>{clearTimeout(tm);tm=setTimeout(()=>{try{go()}catch(e){}},200)};document.fonts.ready.then(again);(document.fonts.load?document.fonts.load('800 100px Unbounded'):Promise.resolve()).then(again,again);addEventListener('load',again);setTimeout(again,1500);setTimeout(again,4000);addEventListener('resize',again);
+})();
+</script>
+<script>(()=>{
+const hero=document.querySelector('.hero'),main=document.querySelector('main'),old=document.querySelector('.trail-p');if(!hero||!main)return;
+if(old)old.style.display='none';
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const pal=[[0,0,0,0],[.12,70,20,150],[.26,40,110,255],[.4,90,60,230],[.52,235,40,70],[.64,255,120,40],[.78,215,35,20],[.9,150,12,10],[1,110,6,6]];
+function col(v){v=Math.max(0,Math.min(1,v));for(let i=1;i<pal.length;i++){if(v<=pal[i][0]){const a=pal[i-1],b=pal[i],f=(v-a[0])/(b[0]-a[0]);return[a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f,a[3]+(b[3]-a[3])*f]}}return[110,6,6]}
+const L=[{n:9,w:[36,60],blur:5,op:.22,sp:.8},{n:9,w:[20,34],blur:2,op:.32,sp:.92},{n:7,w:[10,18],blur:0,op:.45,sp:1.05}];
+function sprite(hw,len){const W=hw*2+2,H=Math.max(4,len),c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d'),im=g.createImageData(W,H),o=im.data;
+ for(let y=0;y<H;y++){const u=y/H,tp=Math.sin(Math.PI*u),wide=hw*(.35+.65*tp);for(let x=0;x<W;x++){const dx=x-hw,r=Math.abs(dx)/Math.max(1,wide),v=(r<.35?1:1-(r-.35)/.65*1.05)*Math.pow(tp,.7);if(v<=0)continue;const cc=col(v),k=(y*W+x)*4;o[k]=cc[0];o[k+1]=cc[1];o[k+2]=cc[2];o[k+3]=Math.min(255,v*1.5*255)}}
+ g.putImageData(im,0,0);return c}
+let layers=[],top0=0,hgt=0,used=[];
+function place(el,wv){let x,t=0;do{x=.04+Math.random()*.92;t++}while(t<30&&used.some(u=>u!==el&&Math.abs(u._x-x)<.06&&Math.abs(parseFloat(u.style.top)-parseFloat(el.style.top||0))<40));el._x=x;el.style.left=(x*100)+'%';el.style.top=(Math.random()*(1-wv)*100)+'%'}
+function build(){
+ layers.forEach(l=>l.remove());layers=[];used=[];
+ const mr=main.getBoundingClientRect(),hr=hero.getBoundingClientRect(),bk=document.getElementById('booking');
+ top0=hr.bottom-mr.top;hgt=(bk?bk.getBoundingClientRect().top:mr.bottom)-hr.bottom;if(hgt<50)return;
+ const k=Math.max(.4,Math.min(1,mr.width/1100));
+ L.forEach(ly=>{
+  const d=document.createElement('div');d.className='flare';d.setAttribute('aria-hidden','true');
+  d.style.cssText=`position:absolute;left:0;top:${top0}px;width:100%;height:${hgt}px;z-index:0;pointer-events:none;opacity:${ly.op};filter:blur(${ly.blur}px);will-change:transform`;
+  d.dataset.sp=ly.sp;const nn=mr.width<700?Math.ceil(ly.n*.6):ly.n;
+  for(let i=0;i<nn;i++){
+   const hw=Math.round((ly.w[0]+Math.random()*(ly.w[1]-ly.w[0]))*k),len=Math.round(hgt*(.12+Math.random()*.2)),c=sprite(hw,len);
+   c.style.cssText=`position:absolute;width:${hw*2}px;height:${len}px;margin-left:${-hw}px;transform-origin:50% 50%;`;
+   const dur=7+Math.random()*7;
+   if(!reduce){c.style.animation=`flarebr ${dur}s ease-in-out ${-Math.random()*dur}s infinite`;c.addEventListener('animationiteration',()=>place(c,len/hgt))}
+   d.appendChild(c);used.push(c);place(c,len/hgt)}
+  main.insertBefore(d,main.firstChild.nextSibling);layers.push(d)});
+ upd();
+}
+let raf=0;
+function upd(){if(raf)return;raf=requestAnimationFrame(()=>{raf=0;if(reduce)return;const y=scrollY;layers.forEach(d=>{d.style.transform=`translate3d(0,${(y-top0)*(1-(+d.dataset.sp))}px,0)`})})}
+let tm;const again=()=>{clearTimeout(tm);tm=setTimeout(build,250)};
+(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{again();addEventListener('load',again);addEventListener('resize',again);addEventListener('scroll',upd,{passive:true})});
+})();</script>
+</body>
+</html>
