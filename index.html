@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="gated">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -342,6 +342,17 @@ header .lg{width:18px;height:18px}
   details .full{font-size:15px}
   .set .intro,.book .lead{font-size:16px!important}
 }
+
+.gate{position:fixed;inset:0;z-index:200;background:radial-gradient(ellipse 60% 50% at 50% 50%,#3a0306 0%,#090405 70%);display:grid;place-items:center;transition:opacity .6s ease,visibility .6s ease}
+.gate.out{opacity:0;visibility:hidden}
+.gate-in{outline:none;background:none;border:0;color:#fff;cursor:pointer;display:grid;justify-items:center;gap:22px;padding:40px}
+.g-n{font:800 clamp(44px,9vw,130px)/.95 var(--display);text-transform:uppercase;letter-spacing:-.02em}
+.g-e{display:inline-flex;align-items:center;gap:12px;font:600 14px var(--body);letter-spacing:.28em;text-transform:uppercase;border:1px solid rgba(239,229,214,.35);border-radius:999px;padding:14px 26px;transition:border-color .2s ease,background .2s ease}
+.gate-in:focus-visible .g-e,.gate-in:hover .g-e{border-color:#ff3b22;background:rgba(227,6,28,.15)}
+.gate-in:active .g-e{transform:scale(.97)}
+.g-e .eq i{animation:eq 900ms ease-in-out infinite}.g-e .eq i:nth-child(2){animation-delay:-.3s}.g-e .eq i:nth-child(3){animation-delay:-.6s}.g-e .eq i:nth-child(4){animation-delay:-.15s}
+.g-s{font:500 13px var(--body);color:var(--ash);letter-spacing:.06em}
+html.gated{overflow:hidden}
 </style>
 </head>
 <body>
@@ -350,6 +361,13 @@ header .lg{width:18px;height:18px}
 <div class="leak" aria-hidden="true"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<div class="gate" id="gate" role="dialog" aria-label="Entrar a la página de Valen Grille">
+  <button type="button" class="gate-in" id="gateBtn">
+    <span class="g-n" translate="no">Valen Grille</span>
+    <span class="g-e"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span data-en="Tap to enter">Tocá para entrar</span></span>
+    <span class="g-s" data-en="With sound: Redención (Unreleased)">Con sonido: Redención (Unreleased)</span>
+  </button>
+</div>
 <audio id="track" src="img/redencion.mp3" preload="auto" loop></audio>
 <header><div class="wrap bar">
   <a class="logo" href="#top" translate="no">Valen Grille</a>
@@ -652,7 +670,9 @@ if(nb&&tr){tr.volume=.8;let user=false;
  const sync=()=>nb.setAttribute('aria-pressed',tr.paused?'false':'true');
  tr.addEventListener('play',sync);tr.addEventListener('pause',sync);
  const start=()=>{const p=tr.play();p&&p.catch&&p.catch(()=>{})};
- start();
+ const g=document.getElementById('gate'),gb=document.getElementById('gateBtn');
+ const enter=()=>{user=true;start();g.classList.add('out');document.documentElement.classList.remove('gated');setTimeout(()=>g.remove(),700)};
+ gb.addEventListener('click',enter);gb.focus();
  const first=e=>{if(user)return;user=true;['pointerdown','keydown','touchstart'].forEach(t=>removeEventListener(t,first,true));if(e.target.closest&&e.target.closest('#nowBtn'))return;if(tr.paused)start()};
  ['pointerdown','keydown','touchstart'].forEach(t=>addEventListener(t,first,true));
  nb.addEventListener('click',()=>{user=true;tr.paused?start():tr.pause()});
