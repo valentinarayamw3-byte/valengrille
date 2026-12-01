@@ -314,6 +314,17 @@ header .lg{width:18px;height:18px}
 .mpanel nav a:hover{color:#ff3b22!important}
 @media (max-width:900px){.now .nt{display:none}.hl{display:none}}
 @media (max-width:560px){.now{display:none}header .bar{grid-template-columns:1fr auto}.lang span{display:none}.hr{gap:16px}.menu span{display:none}}
+
+.pkcard{position:absolute;right:max(24px,calc((100vw - 1180px)/2));bottom:8vh;z-index:6;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto auto;column-gap:22px;width:310px;padding:20px 22px;background:rgba(8,4,4,.62);border:1px solid rgba(239,229,214,.2);border-radius:14px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;text-decoration:none;transition:transform 160ms cubic-bezier(.23,1,.32,1),border-color 200ms ease}
+.pkcard:hover{border-color:rgba(255,59,34,.7)}
+.pkcard:active{transform:scale(.97)}
+.pk-k{grid-column:1;font:600 11px var(--body);letter-spacing:.24em;text-transform:uppercase;color:#ff7a3c}
+.pk-t{grid-column:1;font:800 30px/1.05 var(--display);text-transform:uppercase;letter-spacing:-.02em;margin-top:6px}
+.pk-s{grid-column:1;font:500 13px/1.35 var(--body);color:var(--ash);margin-top:6px}
+.pk-i{grid-column:2;grid-row:1/4;align-self:center;width:46px;height:46px;border-radius:50%;background:#e3061c;display:grid;place-items:center}
+.pk-i svg{width:22px;height:22px;color:#fff}
+.pkm{display:none}
+@media (max-width:760px){.pkcard:not(.pkm){display:none}.pkm{display:grid;position:static;width:auto;margin-top:14px;padding:14px 16px}.pkm .pk-t{font-size:22px}}
 </style>
 </head>
 <body>
@@ -354,7 +365,19 @@ header .lg{width:18px;height:18px}
     <p class="kit">De Mendoza, radicado en Buenos Aires</p>
     <p class="lede">Productor, multiinstrumentista y DJ. Electrónica melódica con una guitarra en vivo arriba de la mezcla.</p>
     <div class="btns"><a class="btn f" href="https://wa.me/5492975201908?text=Buenas%20Kiara%2C%20estuve%20viendo%20el%20press%20kit%20de%20Valen%20Grille%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s." target="_blank" rel="noopener">Contratar a Valen Grille</a><a class="btn" href="#fotos">Fotos de prensa</a></div>
+    <a class="pkcard pkm" href="Rider_Valen_Grille.pdf" target="_blank" rel="noopener" download>
+    <span class="pk-k" data-en="Download">Descargar</span>
+    <span class="pk-t">Press kit</span>
+    <span class="pk-s" data-en="PDF with bio, rider and contact">PDF con bio, rider y contacto</span>
+    <span class="pk-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+  </a>
   </div></div>
+  <a class="pkcard" href="Rider_Valen_Grille.pdf" target="_blank" rel="noopener" download>
+    <span class="pk-k" data-en="Download">Descargar</span>
+    <span class="pk-t">Press kit</span>
+    <span class="pk-s" data-en="PDF with bio, rider and contact">PDF con bio, rider y contacto</span>
+    <span class="pk-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+  </a>
 </section>
 
 <div class="strip" aria-label="Escenarios"><div class="mq" aria-hidden="true">
