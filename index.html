@@ -322,9 +322,10 @@ header .lg{width:18px;height:18px}
 <div class="leak" aria-hidden="true"></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+<audio id="track" src="img/redencion.mp3" preload="auto" loop></audio>
 <header><div class="wrap bar">
-  <a class="logo" href="#top" translate="no"><svg class="lg" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 17 17 3" stroke="currentColor" stroke-width="2"/></svg>Valen Grille</a>
-  <button class="now" type="button" id="nowBtn" aria-pressed="false" aria-label="Activar el sonido del set en Palacio Alsina"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="nl" data-en="Playing">Sonando</span><span class="nt" data-en="Live set at Palacio Alsina">Set en Palacio Alsina</span></button>
+  <a class="logo" href="#top" translate="no">Valen Grille</a>
+  <button class="now" type="button" id="nowBtn" aria-pressed="false" aria-label="Pausar o reproducir Redención, de Valen Grille y Nazareno Zacarías (inédito)"><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="nl" data-en="Playing">Sonando</span><span class="nt" translate="no">Redención (Unreleased)</span></button>
   <div class="hr">
     <a class="hl" href="https://wa.me/5492975201908?text=Buenas%20Kiara%2C%20estuve%20viendo%20el%20press%20kit%20de%20Valen%20Grille%20y%20me%20gustar%C3%ADa%20saber%20m%C3%A1s." target="_blank" rel="noopener" data-en="Booking">Contratación</a>
     <button class="lang" type="button" id="langBtn" aria-label="Cambiar idioma"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M2 10h16M10 2c2.6 2.6 2.6 13.4 0 16M10 2c-2.6 2.6-2.6 13.4 0 16" fill="none" stroke="currentColor" stroke-width="1.4"/></svg><span data-en="Language">Idioma</span><b id="langTag">ES</b></button>
@@ -606,7 +607,16 @@ let tm;const again=()=>{clearTimeout(tm);tm=setTimeout(build,250)};
 })();</script>
 <script>(()=>{
 const v=document.getElementById('v1'),nb=document.getElementById('nowBtn');
-if(nb&&v){nb.addEventListener('click',()=>{const on=v.muted||v.paused;v.muted=!on;if(on){const p=v.play();p&&p.catch&&p.catch(()=>{})}nb.setAttribute('aria-pressed',on?'true':'false')});v.addEventListener('volumechange',()=>nb.setAttribute('aria-pressed',(!v.muted&&!v.paused)?'true':'false'))}
+const tr=document.getElementById('track');
+if(nb&&tr){tr.volume=.8;let user=false;
+ const sync=()=>nb.setAttribute('aria-pressed',tr.paused?'false':'true');
+ tr.addEventListener('play',sync);tr.addEventListener('pause',sync);
+ const start=()=>{const p=tr.play();p&&p.catch&&p.catch(()=>{})};
+ start();
+ const first=e=>{if(user)return;user=true;['pointerdown','keydown','touchstart'].forEach(t=>removeEventListener(t,first,true));if(e.target.closest&&e.target.closest('#nowBtn'))return;if(tr.paused)start()};
+ ['pointerdown','keydown','touchstart'].forEach(t=>addEventListener(t,first,true));
+ nb.addEventListener('click',()=>{user=true;tr.paused?start():tr.pause()});
+ if(v)v.muted=true;}
 const mb=document.getElementById('menuBtn'),mp=document.getElementById('menuPanel');
 const setM=o=>{mp.hidden=!o;mb.setAttribute('aria-expanded',o);document.documentElement.style.overflow=o?'hidden':''};
 mb.addEventListener('click',()=>setM(mp.hidden));mp.addEventListener('click',e=>{if(e.target.closest('a')||e.target===mp)setM(false)});
