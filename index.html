@@ -411,6 +411,19 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
   .hero .lede{margin-top:0!important}
 }
 @media (max-width:380px){.hero .btn{padding-inline:14px!important;font-size:13px!important}}
+
+/* próximas fechas */
+.gigs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.gig{display:grid;grid-template-columns:auto 1fr;grid-template-rows:1fr auto;gap:18px 22px;padding:24px;border:1px solid var(--line);background:rgba(10,4,5,.55)}
+.gd b{display:block;font:800 clamp(40px,4.4vw,60px)/.9 var(--display);color:#e3061c;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.gd span{display:block;margin-top:8px;font:500 13px var(--body);color:var(--ash);letter-spacing:.06em}
+.gt h3{font:800 clamp(20px,1.9vw,26px)/1.05 var(--display);text-transform:uppercase;margin:0 0 8px}
+.gt p{margin:0;color:var(--ash);font-size:15px;line-height:1.45}
+.gt .gf{color:var(--bone)}
+.gb{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;font-size:16px;font-weight:600}
+.gb small{font-size:13px;font-weight:500;opacity:.85}
+@media (max-width:860px){.gigs{grid-template-columns:1fr}}
+@media (max-width:560px){.gig{padding:18px;gap:14px 18px}.gd b{font-size:38px}}
 </style>
 </head>
 <body>
@@ -438,7 +451,7 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 </div></header>
 <div class="mpanel" id="menuPanel" hidden>
   <nav aria-label="Secciones">
-    <a href="#bio">Bio</a><a href="#set" data-en="The set">El set</a><a href="#escenarios" data-en="Played at">Tocó en</a><a href="#musica" data-en="Music">Música</a><a href="#fotos" data-en="Press photos">Fotos de prensa</a><a href="#booking" data-en="Booking">Contratación</a><a href="Rider_Valen_Grille.pdf" target="_blank" rel="noopener" data-en="Rider (PDF)">Rider (PDF)</a>
+    <a href="#fechas" data-en="Dates">Fechas</a><a href="#bio">Bio</a><a href="#set" data-en="The set">El set</a><a href="#escenarios" data-en="Played at">Tocó en</a><a href="#musica" data-en="Music">Música</a><a href="#fotos" data-en="Press photos">Fotos de prensa</a><a href="#booking" data-en="Booking">Contratación</a><a href="Rider_Valen_Grille.pdf" target="_blank" rel="noopener" data-en="Rider (PDF)">Rider (PDF)</a>
   </nav>
 </div>
 
@@ -477,8 +490,24 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 
 
 <!-- 01 BIO -->
+<section class="sec" id="fechas"><div class="wrap">
+  <div class="sh"><span class="n">01 / 07</span><h2 data-en="Upcoming dates">Próximas fechas</h2></div>
+  <div class="body gigs">
+    <article class="gig">
+      <div class="gd"><b>18.12</b><span data-en="Friday">Viernes</span></div>
+      <div class="gt"><h3 translate="no">Side Effects</h3><p>David Sawyer Institute, Palermo</p><p class="gf" data-en="DJ set with guitar">DJ set con guitarra</p></div>
+      <a class="btn f gb" href="https://wa.me/5492975201908?text=Quiero%20que%20me%20anotes%20en%20la%20lista%20para%20el%20Viernes%2018/12%20en%20Sawyer" target="_blank" rel="noopener"><span data-en="Ticket">Entrada</span><small data-en="Guest list on WhatsApp">Lista por WhatsApp</small></a>
+    </article>
+    <article class="gig">
+      <div class="gd"><b>19.12</b><span data-en="Saturday">Sábado</span></div>
+      <div class="gt"><h3 translate="no">Not Welcome</h3><p>Tokyo Club, Costanera</p><p class="gf" data-en="B2B with Ghizzy">B2B con Ghizzy</p></div>
+      <a class="btn f gb" href="https://venti.live/evento/recibida-ditella-x-tokyo-ba/ValentinAraya" target="_blank" rel="noopener"><span data-en="Tickets">Entradas</span><small data-en="On Venti">En Venti</small></a>
+    </article>
+  </div>
+</div></section>
+
 <section class="sec" id="bio"><div class="wrap">
-  <div class="sh"><span class="n">01 / 06</span><h2>Bio</h2></div>
+  <div class="sh"><span class="n">02 / 07</span><h2>Bio</h2></div>
   <div class="body bio">
     <div>
       <p class="short" id="bioShort">Valen Grille es productor, multiinstrumentista y DJ. Es de General Alvear, Mendoza, y se vino a Buenos Aires a estudiar producción musical, carrera en la que ya se recibió. Hoy lleva varios proyectos en simultáneo, todos dedicados a la música. Sus instrumentos principales son la guitarra y la voz. Además, toca bajo, teclados y sintetizadores. Por ahora su formato en vivo es un DJ set con guitarra: house melódico con una guitarra eléctrica en vivo arriba de la mezcla, entre la pista y el rock de atmósferas. Produce sus propios tracks en Ableton y el próximo paso es llevarlos a un live set. Es compositor de Diván Grille y forma parte de dos productoras de música electrónica, Not Welcome y Elements. Debutó como DJ en noviembre de 2026 en Tokyo y cinco días después volvió a tocar en Sawyer Institute.</p>
@@ -498,7 +527,7 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 
 <!-- 02 SET -->
 <section class="sec" id="set"><div class="wrap">
-  <div class="sh"><span class="n">02 / 06</span><h2>El set</h2></div>
+  <div class="sh"><span class="n">03 / 07</span><h2>El set</h2></div>
   <div class="body set">
     <div class="vbox"><video id="v1" src="img/reel-alsina.mp4" poster="img/reel-alsina-poster.jpg" autoplay muted loop playsinline aria-label="Video: Valen Grille tocando guitarra en vivo frente a una pantalla roja"></video>
       <button class="vctl" type="button" aria-label="Pausar video" data-v="v1"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pa" d="M5 3v10M11 3v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="pl2" d="M5 3l8 5-8 5z" fill="currentColor"/></svg></button></div>
@@ -517,7 +546,7 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 
 <!-- 03 TOCÓ EN -->
 <section class="sec" id="escenarios"><div class="wrap">
-  <div class="sh"><span class="n">03 / 06</span><h2>Tocó en</h2></div>
+  <div class="sh"><span class="n">04 / 07</span><h2>Tocó en</h2></div>
   <div class="body rows">
     <div class="row"><span class="y">26.11.26</span><span class="t">Sawyer Institute</span><span class="p">Buenos Aires</span><span class="r">DJ set con guitarra</span></div>
     <div class="row hl"><span class="y">21.11.26</span><span class="t">Not Welcome &amp; Break &amp; Sweet</span><span class="p">Tokyo, Buenos Aires</span><span class="r">DJ set híbrido</span></div>
@@ -531,7 +560,7 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 
 <!-- 04 MÚSICA -->
 <section class="sec" id="musica"><div class="wrap">
-  <div class="sh"><span class="n">04 / 06</span><h2>Música</h2></div>
+  <div class="sh"><span class="n">05 / 07</span><h2>Música</h2></div>
   <div class="body mus">
     <a class="rel" href="https://instagram.com/divangrille"><img src="img/ig05.jpg" alt=""><div><b>Diván Grille</b><span>Primer disco conceptual. Compositor y guitarra. En todas las plataformas.</span></div></a>
     <div class="rel"><img src="img/caminante.jpg" alt=""><div><b>El Caminante Eterno</b><span>Álbum solista de diez canciones, en producción. Rock de atmósferas voladoras.</span></div></div>
@@ -540,7 +569,7 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 
 <!-- 06 FOTOS -->
 <section class="sec" id="fotos"><div class="wrap">
-  <div class="sh"><span class="n">05 / 06</span><h2>Fotos de prensa</h2></div>
+  <div class="sh"><span class="n">06 / 07</span><h2>Fotos de prensa</h2></div>
   <div class="body">
     <p class="muted small" style="margin-bottom:18px">Todas las fotos en alta resolución están en una carpeta de Drive, listas para descargar. Si publicás alguna, mencioná a @valen.grille.</p>
     <p style="margin-bottom:22px"><a class="btn f" href="https://drive.google.com/drive/folders/1NVJpbzkuUXkWDzwre5rPgY6v96xM8lbL" target="_blank" rel="noopener" data-en="Open press photos folder">Abrir carpeta de fotos</a></p>
@@ -565,7 +594,7 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 
 <!-- 07 BOOKING -->
 <section class="book" id="booking"><div class="wrap">
-  <p style="font-size:14px;margin-bottom:16px">06 / 06</p>
+  <p style="font-size:14px;margin-bottom:16px">07 / 07</p>
   <h2>Contratar a <span>Valen Grille</span></h2>
   <p class="lead">Para clubes, festivales, eventos de marca y shows con guitarra en vivo. Escribí con fecha, lugar y formato, y te respondo con disponibilidad.</p>
   <div class="contacts">
