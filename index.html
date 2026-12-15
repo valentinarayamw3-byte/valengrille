@@ -425,35 +425,7 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 @media (max-width:860px){.gigs{grid-template-columns:1fr}}
 @media (max-width:560px){.gig{padding:18px;gap:14px 18px}.gd b{font-size:38px}}
 
-/* prueba: foto del flyer como inicio */
-.hero h1.tx{font-size:0!important;line-height:0!important;text-shadow:none!important;padding-top:1vh}
-.hero h1.tx::before,.hero h1.tx::after{display:none!important}
-.hero h1.tx{display:flex!important;justify-content:center;width:100%!important;margin:0 auto!important;left:0!important;transform:none!important}
-.hero h1.tx img{display:block;width:min(70vw,1060px);height:auto;filter:drop-shadow(0 0 14px rgba(232,35,26,.45))}
-.hero .trail-h{display:none!important}
-.hero .bg.fly{background:#0b0a17}
-.hero .bg.fly::before{display:none}
-.hero .bg.fly img{object-position:56% 52%!important;filter:saturate(1.1) contrast(1.05)!important}
-@media (max-width:760px){
-  .hero{min-height:0!important;display:block!important;padding-top:150px;background:var(--ink)!important}
-  .hero::before,.hero .grain{display:none!important}
-  .hero .bg.fly{bottom:auto!important;height:440px;top:64px!important}
-  .hero .bg.fly img{width:100%!important;height:100%!important;top:0!important;left:0!important;object-fit:cover!important;object-position:57% 60%!important;transform:none!important;max-width:none!important}
-  .hero .mast{top:78px!important}
-  .hero h1.tx img{width:92vw}
-  .hero::after{height:520px;bottom:auto!important;background:linear-gradient(180deg,rgba(10,8,7,.6) 0%,rgba(10,8,7,0) 24%,rgba(10,8,7,0) 62%,var(--ink) 100%)!important}
-  .hero .wrap{position:relative;z-index:2}
-  .hero-in{padding:290px 0 40px!important}
-}
 
-/* título con movimiento, como la foto */
-.hero h1.tx{position:relative}
-.hero h1.tx img{animation:tmove 10s cubic-bezier(.45,0,.55,1) infinite;will-change:transform,filter}
-.hero h1.tx::after{content:""!important;display:block!important;position:absolute;inset:0;pointer-events:none;background:url(img/titulo-flyer.png) center/min(70vw,1060px) auto no-repeat;mix-blend-mode:screen;opacity:0;animation:tghost 10s cubic-bezier(.45,0,.55,1) infinite}
-@keyframes tmove{0%,100%{transform:translateX(0);filter:blur(0) drop-shadow(0 0 14px rgba(232,35,26,.45))}35%{transform:translateX(-2px);filter:blur(.6px) drop-shadow(0 0 16px rgba(232,35,26,.5))}55%{transform:translateX(1.5px);filter:blur(.2px) drop-shadow(0 0 14px rgba(232,35,26,.45))}}
-@keyframes tghost{0%,100%{opacity:0;transform:translateX(0);filter:blur(2px)}35%{opacity:.28;transform:translateX(11px);filter:blur(4px)}55%{opacity:.14;transform:translateX(-6px);filter:blur(3px)}75%{opacity:0;transform:translateX(0)}}
-@media (max-width:760px){.hero h1.tx::after{background-size:92vw auto}}
-@media (prefers-reduced-motion:reduce){.hero h1.tx img,.hero h1.tx::after{animation:none}}
 
 /* menú desplegable */
 .mpanel nav a{display:block!important}
@@ -472,19 +444,9 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 }
 @media (prefers-reduced-motion:reduce){.mpanel:not([hidden]) nav{animation:none}}
 
-/* portada completa en celular */
-@media (max-width:760px){
-  .hero{min-height:100svh!important;padding-top:0!important;display:grid!important;align-items:end!important}
-  .hero .bg.fly{position:absolute!important;inset:0!important;height:auto!important;top:0!important;bottom:0!important}
-  .hero .bg.fly img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 34%!important}
-  .hero::after{display:block!important;height:auto!important;inset:0!important;bottom:0!important;background:linear-gradient(180deg,rgba(10,8,7,.55) 0%,rgba(10,8,7,0) 20%,rgba(10,8,7,0) 55%,rgba(10,8,7,.85) 86%,var(--ink) 100%)!important}
-  .hero-in{padding:0 0 34px!important;margin-top:0!important}
-  #fechas.sec{padding-top:56px!important}
-}
 
 /* ajuste celular 2 */
 @media (max-width:760px){
-  .hero-in{padding-bottom:20px!important}
   #fechas.sec{padding-top:48px!important}
   .gig{grid-template-columns:1fr!important;gap:10px!important;padding:18px!important}
   .gd{display:flex;align-items:baseline;gap:12px}
@@ -544,14 +506,14 @@ header .logo .lgt{display:block;height:14px;width:auto;filter:drop-shadow(0 0 6p
 <canvas class="trail-p" aria-hidden="true"></canvas>
 
 <section class="hero" aria-label="Valen Grille">
-  <div class="bg fly"><picture><source media="(max-width:760px)" srcset="img/hero-v4-m.jpg" width="1190" height="2276"><img src="img/hero-v4.jpg" width="1717" height="954" alt="Valen Grille en la cabina tomándose los lentes, entre luces hexagonales y rayos azules" fetchpriority="high"></picture></div>
+  <div class="bg"><img src="img/st-brazos.jpg" alt="Retrato de Valen Grille con pañuelo de cadenas, lentes ovalados y brazos cruzados sobre fondo rojo" fetchpriority="high"></div>
   <canvas class="trail-h" aria-hidden="true"></canvas>
   <div class="mast">
     
-    <h1 translate="no" aria-label="Valen Grille" class="tx"><img src="img/titulo-flyer.png" width="908" height="95" alt="Valen Grille"></h1>
+    <h1 translate="no" aria-label="Valen Grille"><span>Valen</span> <span>Grille</span></h1>
   </div>
   <div class="grain" aria-hidden="true"></div>
-  
+  <div class="cut" aria-hidden="true"><img src="img/st-brazos-cut.webp" alt=""></div>
   <div class="wrap"><div class="hero-in">
     <p class="kit">De Mendoza, radicado en Buenos Aires</p>
     <p class="lede">Productor, multiinstrumentista y DJ. DJ set con guitarra en vivo.</p>
