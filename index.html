@@ -424,6 +424,27 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 .gb small{font-size:13px;font-weight:500;opacity:.85}
 @media (max-width:860px){.gigs{grid-template-columns:1fr}}
 @media (max-width:560px){.gig{padding:18px;gap:14px 18px}.gd b{font-size:38px}}
+
+/* prueba: foto del flyer como inicio */
+.hero h1.tx{font-size:0!important;line-height:0!important;text-shadow:none!important;padding-top:1vh}
+.hero h1.tx::before,.hero h1.tx::after{display:none!important}
+.hero h1.tx{display:flex!important;justify-content:center;width:100%!important;margin:0 auto!important;left:0!important;transform:none!important}
+.hero h1.tx img{display:block;width:min(70vw,1060px);height:auto;filter:drop-shadow(0 0 14px rgba(232,35,26,.45))}
+.hero .trail-h{display:none!important}
+.hero .bg.fly{background:#0b0a17}
+.hero .bg.fly::before{display:none}
+.hero .bg.fly img{object-position:54% 62%!important;filter:saturate(1.1) contrast(1.05)!important}
+@media (max-width:760px){
+  .hero{min-height:0!important;display:block!important;padding-top:150px;background:var(--ink)!important}
+  .hero::before,.hero .grain{display:none!important}
+  .hero .bg.fly{bottom:auto!important;height:440px;top:64px!important}
+  .hero .bg.fly img{width:100%!important;height:100%!important;top:0!important;left:0!important;object-fit:cover!important;object-position:56% 90%!important;transform:none!important;max-width:none!important}
+  .hero .mast{top:78px!important}
+  .hero h1.tx img{width:92vw}
+  .hero::after{height:520px;bottom:auto!important;background:linear-gradient(180deg,rgba(10,8,7,.6) 0%,rgba(10,8,7,0) 24%,rgba(10,8,7,0) 62%,var(--ink) 100%)!important}
+  .hero .wrap{position:relative;z-index:2}
+  .hero-in{padding:290px 0 40px!important}
+}
 </style>
 </head>
 <body>
@@ -459,14 +480,14 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 <canvas class="trail-p" aria-hidden="true"></canvas>
 
 <section class="hero" aria-label="Valen Grille">
-  <div class="bg"><img src="img/st-brazos.jpg" alt="Retrato de Valen Grille con pañuelo de cadenas, lentes ovalados y brazos cruzados sobre fondo rojo" fetchpriority="high"></div>
+  <div class="bg fly"><picture><img src="img/hero-flyer.jpg" alt="Valen Grille en la cabina tomándose los lentes, entre luces hexagonales y rayos azules" fetchpriority="high"></picture></div>
   <canvas class="trail-h" aria-hidden="true"></canvas>
   <div class="mast">
     
-    <h1 translate="no" aria-label="Valen Grille"><span>Valen</span> <span>Grille</span></h1>
+    <h1 translate="no" aria-label="Valen Grille" class="tx"><img src="img/titulo-flyer.png" width="908" height="95" alt="Valen Grille"></h1>
   </div>
   <div class="grain" aria-hidden="true"></div>
-  <div class="cut" aria-hidden="true"><img src="img/st-brazos-cut.webp" alt=""></div>
+  
   <div class="wrap"><div class="hero-in">
     <p class="kit">De Mendoza, radicado en Buenos Aires</p>
     <p class="lede">Productor, multiinstrumentista y DJ. DJ set con guitarra en vivo.</p>
