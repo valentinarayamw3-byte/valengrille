@@ -472,6 +472,27 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 }
 @media (prefers-reduced-motion:reduce){.mpanel:not([hidden]) nav{animation:none}}
 
+/* ajuste celular 2 */
+@media (max-width:760px){
+  .hero-in{padding-bottom:20px!important}
+  #fechas.sec{padding-top:48px!important}
+  .gig{grid-template-columns:1fr!important;gap:10px!important;padding:18px!important}
+  .gd{display:flex;align-items:baseline;gap:12px}
+  .gd b{font-size:44px!important}
+  .gd span{margin:0!important;font-size:14px!important}
+  .gt h3{font-size:22px!important;margin-bottom:4px!important}
+  .gb{margin-top:6px;padding:15px 18px!important}
+  .contacts{gap:10px!important}
+  .ct{display:grid!important;grid-template-columns:1fr auto;align-items:center;gap:2px 12px!important;padding:16px!important;border-radius:14px!important}
+  .ct small{grid-column:1/-1;font-size:12px!important}
+  .ct b{font-size:20px!important;grid-column:1}
+  .ct .muted{grid-column:1;font-size:13px}
+  .ct .acts{grid-column:2;grid-row:2/4;margin:0!important;flex-wrap:nowrap}
+  .ct .acts a,.ct .acts button{padding:8px 12px!important}
+  .book h2{margin-bottom:0}
+  footer .wrap{flex-direction:column;gap:10px}
+}
+
 /* marca chica del encabezado */
 header .logo{transition:opacity 1.4s cubic-bezier(.23,1,.32,1),transform 1.4s cubic-bezier(.23,1,.32,1)}
 body.on-hero header .logo{opacity:0;transform:translateY(-4px);pointer-events:none}
@@ -661,7 +682,7 @@ header .logo .lgt{display:block;height:14px;width:auto;filter:drop-shadow(0 0 6p
 </div></section>
 </main>
 
-<footer><div class="wrap"><span class="s" translate="no">Valen Grille</span><span>De Mendoza, radicado en Buenos Aires</span></div></footer>
+<footer><div class="wrap"><span class="s" translate="no"><img src="img/titulo-flyer.png" alt="Valen Grille" width="908" height="95" style="display:block;height:18px;width:auto"></span><span>De Mendoza, radicado en Buenos Aires</span></div></footer>
 
 <script>
 (function(){
