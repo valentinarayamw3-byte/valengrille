@@ -445,6 +445,11 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 @media (prefers-reduced-motion:reduce){.mpanel:not([hidden]) nav{animation:none}}
 
 
+/* portada en celular: sin corte duro arriba de la foto */
+@media (max-width:760px){
+  .hero .bg img{-webkit-mask:linear-gradient(180deg,transparent 0,#000 140px)!important;mask:linear-gradient(180deg,transparent 0,#000 140px)!important}
+}
+
 /* ajuste celular 2 */
 @media (max-width:760px){
   #fechas.sec{padding-top:48px!important}
