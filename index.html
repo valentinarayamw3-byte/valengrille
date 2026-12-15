@@ -537,7 +537,7 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 /* celular: portada completa a pantalla entera */
 @media (max-width:760px){
   .hero{min-height:100vh!important;min-height:100lvh!important;padding-top:0!important;display:grid!important;align-items:end!important;position:relative;overflow:hidden}
-  .hero::before{content:""!important;display:block!important;position:absolute;inset:-40px;z-index:-3;background:url(img/hero-flyer-hd.jpg) 58% 60%/cover no-repeat;filter:blur(26px) brightness(.42) saturate(1.2);opacity:1!important;animation:none!important}
+  .hero::before{content:""!important;display:block!important;position:absolute;inset:-40px;z-index:-3;background:url(img/hero-flyer-hd.jpg) 58% 60%/cover no-repeat;filter:blur(26px) brightness(.42) saturate(1.2);opacity:1!important;animation:none!important;-webkit-mask:linear-gradient(180deg,#000 55%,transparent 96%);mask:linear-gradient(180deg,#000 55%,transparent 96%)}
   .hero .bg.fly{top:118px!important;bottom:150px!important;height:auto!important}
   .hero .bg.fly img,.hero .bg.fly::before,.hero .bg.fly::after{object-position:58% 100%!important;background-position:58% 100%!important}
   .hero-in{padding:0 0 30px!important;margin-top:0!important}
