@@ -448,10 +448,10 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 
 /* título con movimiento, como la foto */
 .hero h1.tx{position:relative}
-.hero h1.tx img{animation:tmove 5.5s cubic-bezier(.45,0,.55,1) infinite;will-change:transform,filter}
-.hero h1.tx::after{content:""!important;display:block!important;position:absolute;inset:0;pointer-events:none;background:url(img/titulo-flyer.png) center/min(70vw,1060px) auto no-repeat;mix-blend-mode:screen;opacity:0;animation:tghost 5.5s cubic-bezier(.45,0,.55,1) infinite}
-@keyframes tmove{0%,100%{transform:translateX(0);filter:blur(0) drop-shadow(0 0 14px rgba(232,35,26,.45))}35%{transform:translateX(-4px);filter:blur(1.2px) drop-shadow(0 0 18px rgba(232,35,26,.55))}55%{transform:translateX(3px);filter:blur(.4px) drop-shadow(0 0 14px rgba(232,35,26,.45))}}
-@keyframes tghost{0%,100%{opacity:0;transform:translateX(0);filter:blur(2px)}35%{opacity:.55;transform:translateX(22px);filter:blur(5px)}55%{opacity:.3;transform:translateX(-12px);filter:blur(3px)}75%{opacity:0;transform:translateX(0)}}
+.hero h1.tx img{animation:tmove 10s cubic-bezier(.45,0,.55,1) infinite;will-change:transform,filter}
+.hero h1.tx::after{content:""!important;display:block!important;position:absolute;inset:0;pointer-events:none;background:url(img/titulo-flyer.png) center/min(70vw,1060px) auto no-repeat;mix-blend-mode:screen;opacity:0;animation:tghost 10s cubic-bezier(.45,0,.55,1) infinite}
+@keyframes tmove{0%,100%{transform:translateX(0);filter:blur(0) drop-shadow(0 0 14px rgba(232,35,26,.45))}35%{transform:translateX(-2px);filter:blur(.6px) drop-shadow(0 0 16px rgba(232,35,26,.5))}55%{transform:translateX(1.5px);filter:blur(.2px) drop-shadow(0 0 14px rgba(232,35,26,.45))}}
+@keyframes tghost{0%,100%{opacity:0;transform:translateX(0);filter:blur(2px)}35%{opacity:.28;transform:translateX(11px);filter:blur(4px)}55%{opacity:.14;transform:translateX(-6px);filter:blur(3px)}75%{opacity:0;transform:translateX(0)}}
 @media (max-width:760px){.hero h1.tx::after{background-size:92vw auto}}
 @media (prefers-reduced-motion:reduce){.hero h1.tx img,.hero h1.tx::after{animation:none}}
 
