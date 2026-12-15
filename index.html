@@ -456,12 +456,14 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 @media (prefers-reduced-motion:reduce){.hero h1.tx img,.hero h1.tx::after{animation:none}}
 
 /* marca chica del encabezado */
+header .logo{transition:opacity 1.4s cubic-bezier(.23,1,.32,1),transform 1.4s cubic-bezier(.23,1,.32,1)}
+body.on-hero header .logo{opacity:0;transform:translateY(-4px);pointer-events:none}
 header .logo{white-space:nowrap}
 header .logo .lgt{display:block;height:14px;width:auto;filter:drop-shadow(0 0 6px rgba(232,35,26,.35))}
 @media (max-width:560px){header .logo .lgt{height:11px}}
 </style>
 </head>
-<body>
+<body class="on-hero">
 <a class="skip" href="#booking">Ir a booking</a>
 <div class="grain" aria-hidden="true"></div>
 <div class="leak" aria-hidden="true"></div>
