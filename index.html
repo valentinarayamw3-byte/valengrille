@@ -472,6 +472,16 @@ header .lgi{height:46px;width:auto;margin:-6px 4px -6px 0;filter:drop-shadow(0 0
 }
 @media (prefers-reduced-motion:reduce){.mpanel:not([hidden]) nav{animation:none}}
 
+/* portada completa en celular */
+@media (max-width:760px){
+  .hero{min-height:100svh!important;padding-top:0!important;display:grid!important;align-items:end!important}
+  .hero .bg.fly{position:absolute!important;inset:0!important;height:auto!important;top:0!important;bottom:0!important}
+  .hero .bg.fly img{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 34%!important}
+  .hero::after{display:block!important;height:auto!important;inset:0!important;bottom:0!important;background:linear-gradient(180deg,rgba(10,8,7,.55) 0%,rgba(10,8,7,0) 20%,rgba(10,8,7,0) 55%,rgba(10,8,7,.85) 86%,var(--ink) 100%)!important}
+  .hero-in{padding:0 0 34px!important;margin-top:0!important}
+  #fechas.sec{padding-top:56px!important}
+}
+
 /* ajuste celular 2 */
 @media (max-width:760px){
   .hero-in{padding-bottom:20px!important}
@@ -534,7 +544,7 @@ header .logo .lgt{display:block;height:14px;width:auto;filter:drop-shadow(0 0 6p
 <canvas class="trail-p" aria-hidden="true"></canvas>
 
 <section class="hero" aria-label="Valen Grille">
-  <div class="bg fly"><picture><img src="img/hero-cabina-trail.jpg" width="1717" height="954" alt="Valen Grille en la cabina tomándose los lentes, entre luces hexagonales y rayos azules" fetchpriority="high"></picture></div>
+  <div class="bg fly"><picture><source media="(max-width:760px)" srcset="img/hero-cabina-trail-m.jpg" width="1190" height="2276"><img src="img/hero-cabina-trail.jpg" width="1717" height="954" alt="Valen Grille en la cabina tomándose los lentes, entre luces hexagonales y rayos azules" fetchpriority="high"></picture></div>
   <canvas class="trail-h" aria-hidden="true"></canvas>
   <div class="mast">
     
